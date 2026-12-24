@@ -1,2 +1,8 @@
-# weather-app
-Search current temperature, humidity and wind speed for any city using the Open-Meteo API. Built with React, JavaScript and CSS3.
+# Weather App
+
+Search current weather by city using the free Open-Meteo API (no key needed). React, JavaScript, CSS3.
+
+## Run
+
+    npm install
+    npm run dev
